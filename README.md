@@ -35,8 +35,8 @@ The Anagrams dataset contains experimental data measuring participants' performa
 |----------|-------------------------------------------------------------------------|
 | **subidr** | Subject ID — a numeric identifier for each participant in the experiment. |
 | **attnr**  | Attention condition — whether the participant was in the *divided* or *focused* attention group. |
-| **num1**   | Numeric measure 1 — likely the number of correct anagrams solved (performance metric). |
-| **num2**   | Numeric measure 2 — possibly average time taken or difficulty rating (continuous value, sometimes float). |
+| **num1**   | Numeric measure 1 — the number of correct anagrams solved (performance metric). |
+| **num2**   | Numeric measure 2 — average time taken or difficulty rating (continuous value, sometimes float). |
 | **num3**   | Numeric measure 3 — another performance-related score (e.g., number of attempts, secondary accuracy measure). |
 
 
